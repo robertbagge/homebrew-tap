@@ -1,15 +1,16 @@
 class Zoetrope < Formula
   desc "Convert .mov files to high-quality gifs using ffmpeg"
   homepage "https://github.com/robertbagge/zoetrope"
-  url "https://github.com/robertbagge/zoetrope/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "668eb67cfa287f268e91ca8ce5df84040cc54f3f0742bdb526eea7cff1d1256e"
+  url "https://github.com/robertbagge/zoetrope/releases/download/v0.2.1/zoetrope-v0.2.1-aarch64-apple-darwin.tar.gz"
+  sha256 "77079c46030e4309f873fc940d915a9f5b932edf38158b4c81ab42092963d281"
+  version "0.2.1"
   license "MIT"
 
-  depends_on "rust" => :build
+  depends_on arch: :arm64
   depends_on "ffmpeg"
 
   def install
-    system "cargo", "install", *std_cargo_args
+    bin.install "zoetrope"
   end
 
   test do
