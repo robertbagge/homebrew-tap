@@ -1,9 +1,9 @@
 class Zoetrope < Formula
   desc "Convert .mov files to high-quality gifs using ffmpeg"
   homepage "https://github.com/robertbagge/zoetrope"
-  url "https://github.com/robertbagge/zoetrope/releases/download/v0.5.0/zoetrope-v0.5.0-aarch64-apple-darwin.tar.gz"
-  sha256 "7702e53e1ffbb7a4591dc0ee641245d66be6d955a00536c47b65e1a785a5726a"
-  version "0.5.0"
+  url "https://github.com/robertbagge/zoetrope/releases/download/v0.6.0/zoetrope-v0.6.0-aarch64-apple-darwin.tar.gz"
+  sha256 "13a7e0d70b709a5eebfb4058cf18bb0ae9b7203b9beffc360f609b7f9eedcc3d"
+  version "0.6.0"
   license "MIT"
 
   depends_on arch: :arm64
